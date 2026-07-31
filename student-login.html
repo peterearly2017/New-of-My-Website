@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login | GodenableMent</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">GC</span>
+        <div>
+          <h2>GodenableMent</h2>
+          <p>Computer Services</p>
+        </div>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about-us.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="student-login.html" class="active">Student Login</a></li>
+          <li><a href="admin-login.html">Admin Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-section">
+      <div class="auth-card">
+        <div class="auth-header">
+          <p class="eyebrow">Student Portal</p>
+          <h1>Student Login</h1>
+          <p>Access your course updates, registration status, and learning resources.</p>
+        </div>
+
+        <form class="auth-form">
+          <label class="field-group">
+            <span>Email Address</span>
+            <input type="email" placeholder="Enter your email" required>
+          </label>
+
+          <label class="field-group">
+            <span>Password</span>
+            <input type="password" placeholder="Enter your password" required>
+          </label>
+
+          <label class="checkbox-group">
+            <input type="checkbox">
+            <span>Remember me</span>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+
+        <p class="auth-footer">
+          New student? <a href="registration.html">Register here</a>
+        </p>
+      </div>
+
+      <aside class="auth-side-card">
+        <h3>Why students use the portal</h3>
+        <ul class="feature-list">
+          <li>View course updates</li>
+          <li>Track registration status</li>
+          <li>Receive important notices</li>
+          <li>Stay connected with support staff</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 GodenableMent Computer Services. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

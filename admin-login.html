@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | GodenableMent</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">GC</span>
+        <div>
+          <h2>GodenableMent</h2>
+          <p>Computer Services</p>
+        </div>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about-us.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="student-login.html">Student Login</a></li>
+          <li><a href="admin-login.html" class="active">Admin Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-section">
+      <div class="auth-card">
+        <div class="auth-header">
+          <p class="eyebrow">Admin Portal</p>
+          <h1>Admin Login</h1>
+          <p>Secure access for administrators managing training and support services.</p>
+        </div>
+
+        <form class="auth-form">
+          <label class="field-group">
+            <span>Admin Email</span>
+            <input type="email" placeholder="Enter admin email" required>
+          </label>
+
+          <label class="field-group">
+            <span>Password</span>
+            <input type="password" placeholder="Enter password" required>
+          </label>
+
+          <label class="checkbox-group">
+            <input type="checkbox">
+            <span>Keep me signed in</span>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+      </div>
+
+      <aside class="auth-side-card">
+        <h3>Admin access includes</h3>
+        <ul class="feature-list">
+          <li>Manage student registrations</li>
+          <li>View course requests</li>
+          <li>Monitor service bookings</li>
+          <li>Access center updates</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 GodenableMent Computer Services. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
